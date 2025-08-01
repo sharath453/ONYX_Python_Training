@@ -1,0 +1,3 @@
+Patient name: Sharath A L
+Patient ID : Ps001
+symptoms : Fever
